@@ -2,13 +2,21 @@
 
 Firmware custom, editor de escritorio y app Android para **Valeton GP-50**, por [Dokken](https://guitarristas.info/usuarios/dokken7789).
 
-**[Web, wiki y descargas](https://gp50-custom-studio.pages.dev/)** · [Release v0.9.7](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/tag/v0.9.7)
+**[Web, wiki y descargas](https://gp50-custom-studio.pages.dev/)** · [Release v0.9.8](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/tag/v0.9.8)
 
 | | Versión | Descarga |
 |---|---|---|
-| GP-50 Custom Firmware | v14 (base oficial V1.1.0) | [GP-50_V1.1.0_NAMCAB_v14_FXStyles.bin](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.7/GP-50_V1.1.0_NAMCAB_v14_FXStyles.bin) |
-| GP50 Custom Studio para Android | 0.9.7 · Android 8+ · Bluetooth | [APK](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.7/GP50-Custom-Studio-0.9.7-Android.apk) · [Fuentes](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.7/GP50-Custom-Studio-0.9.7-Sources.zip) |
-| GP50 Custom Studio Editor | 0.9.6 · Windows 11 x64 | [Instalador](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.7/GP50-Custom-Studio-0.9.6-Setup.exe) |
+| GP-50 Custom Firmware | v14 (base oficial V1.1.0) | [GP-50_V1.1.0_NAMCAB_v14_FXStyles.bin](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.8/GP-50_V1.1.0_NAMCAB_v14_FXStyles.bin) |
+| GP50 Custom Studio para Android | 0.9.8 · Android 8+ · Bluetooth | [APK](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.8/GP50-Custom-Studio-0.9.8-Android.apk) · [Fuentes](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.8/GP50-Custom-Studio-0.9.8-Sources.zip) |
+| GP50 Custom Studio Editor | 0.9.8 · Windows 11 x64 | [Instalador](https://github.com/MarioSanzRodrigo/gp50-custom-studio/releases/download/v0.9.8/GP50-Custom-Studio-0.9.8-Setup.exe) |
+
+## Novedades 0.9.8 (editor y app)
+
+- **Botón Guardar:** los cambios se oyen al momento en la GP-50, pero no se guardan hasta pulsar Guardar (Ctrl+S en el PC). «Descartar» vuelve al preset guardado y, si cambias de preset con cambios pendientes, se pregunta antes.
+- **Español o inglés:** selector ES / EN en la barra superior (y en «Más» en el móvil).
+- **Firmware ordenado:** pestañas «Sonido» (EQ global y colas, a un toque) y «Apariencia», con bloques plegables que muestran su valor actual.
+- **Cadena completa en pantalla:** si no cabe en una fila, los 10 bloques se ven en dos filas de cinco, en orden de señal.
+- **Móvil más cómodo:** botones de al menos 44 px y foco visible.
 
 ## Firmware
 
@@ -32,11 +40,11 @@ Es el mismo editor en el móvil y se conecta a la GP-50 por **Bluetooth**, sin c
 
 - **Funciones:**
   - presets y cadena visual;
-  - edición en vivo;
+  - edición en vivo con botón Guardar;
   - copias;
   - el panel completo del firmware custom.
 - **Interfaz para el móvil:**
-  - pestañas Presets, Editor, Firmware y Más;
+  - pestañas Presets, Editor, Firmware y Más, en español o inglés;
   - barra fija para cambiar de preset;
   - 4 mandos por fila.
 

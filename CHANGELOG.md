@@ -1,5 +1,23 @@
 # Cambios
 
+## 0.9.8 · editor 0.9.8 + app Android 0.9.8
+
+El firmware no cambia: sigue siendo la v14.
+
+- **Botón Guardar, sin autoguardado.** Antes, cada vez que soltabas un control el editor reescribía el preset entero en la memoria de la pedalera. Ahora:
+  - el cambio va al preset activo con los comandos de edición de la GP-50, los mismos que usa Valeton Suite: se oye al momento y la pedalera marca el preset como editado, pero no toca la memoria;
+  - **Guardar** (o Ctrl+S) escribe el preset completo con la escritura verificada de siempre;
+  - **Descartar** vuelve al preset guardado;
+  - al cambiar de preset, salir del editor o cerrar la ventana con cambios pendientes se pregunta: Guardar / Descartar / Cancelar;
+  - cada cambio se comprueba leyendo el preset activo; si la pedalera no lo aplica, la escucha en directo se desactiva para la sesión y no se guarda nada hasta que pulses Guardar.
+- **Idioma español o inglés:** selector ES / EN en la barra superior y en «Más» (móvil). Se recuerda la elección.
+- **Panel del firmware:**
+  - pestañas «Sonido» (EQ global y colas, se abre por defecto) y «Apariencia» (tema, diseño, carga, LEDs, arranque, atenuación y carga del DSP);
+  - cada bloque se pliega y despliega, y plegado muestra su valor actual.
+- **Cadena completa en pantalla:** cuando los 10 bloques no caben en una fila se muestran en dos filas de cinco, en orden de señal (móvil y escritorio). Arrastrar para ordenar funciona en las dos filas.
+- **App Android:** botones y controles de al menos 44 px, Guardar el primero, foco visible y la cadena dentro de su tarjeta.
+- **Tests:** 35 pruebas, entre ellas 200 ediciones aleatorias reproducidas exactamente por un simulador de la pedalera y la comprobación de que la edición en directo nunca envía comandos que guarden.
+
 ## 0.9.7 · editor 0.9.6 + app Android 0.9.7
 
 El firmware no cambia: sigue siendo la v14.
