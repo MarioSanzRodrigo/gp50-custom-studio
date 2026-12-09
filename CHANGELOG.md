@@ -1,5 +1,44 @@
 # Cambios
 
+## 1.0.0 «Sunset Drive» · release estable · firmware Sunset Drive + editor 1.0 + app Android 1.0
+
+Primera versión estable. El firmware `GP-50_V1.1.0_Dokken_SunsetDrive.bin` reúne todo lo de las versiones anteriores
+(v14 publicada y v15–v17, que no se publicaron por separado) y añade escenas.
+
+### Firmware «Sunset Drive» (Valeton GP-50, base oficial V1.1.0)
+
+- **Escenas BASE / SC1 / SC2**, como en la Pocket Master:
+  - el preset guardado es BASE; SC1 y SC2 solo guardan lo que cambias en ellas (volumen, bloques encendidos, modelos
+    —también otra IR u otro NAM— y parámetros);
+  - **mantén EXIT y pulsa SAVE** en la pantalla principal: FS1/FS2 pasan a ser SC1/SC2. El mismo combo vuelve a FS1/FS2;
+  - el cambio de escena solo envía al DSP lo que cambia: sin recarga si son parámetros, y solo el bloque si cambia el modelo;
+  - SAVE guarda BASE y las dos escenas en una sola escritura. Los presets sin escenas funcionan igual.
+- **Escena activa a la vista:** SC1 en azul y SC2 en rojo, resaltada en los seis diseños custom. En Neon, FS1/FS2 y
+  SC1/SC2 en letra grande.
+- **Pulsadores al instante:** encender o apagar un efecto (o cambiar de escena) repinta solo la zona de la cadena y los
+  pulsadores ~35 ms después, en vez del repintado completo a los 100 ms.
+- **Sin microcortes con los diseños custom:** el repintado ya no coincide con la conmutación de bloques del DSP.
+- **Batería con 10 ritmos** además del metrónomo: METRO 4/4, ROCK, HARD ROCK, POP, FUNK, SHUFFLE, METAL, BALLAD, DISCO y 6/8 BLUES.
+- **Outrun:** el nombre del preset es un rótulo de neón rosa.
+- **Desde la v14 (incluido):**
+  - 7 diseños: Original, Studio, Amp Panel, Neon, Stack, Matrix y Outrun, cada uno con su Global Settings a juego (v15, v17);
+  - cadena libre: DST y EQ en cualquier posición (v17);
+  - EQ global en directo en Global Settings (v17);
+  - tap tempo promediado con los 4 últimos toques (v16);
+  - BPM como metrónomo de los ritmos y vista de cadena más fluida (v14.1, v14.2).
+
+### Editor 1.0 (Windows) y app Android 1.0
+
+- **Panel Escenas** (PC y móvil): interruptor FS1 · FS2 ⟷ SC1 · SC2, pestañas BASE · SC1 · SC2 con el número de cambios
+  de cada una e «Igualar a BASE».
+- **Colores de escena:** SC1 en azul y SC2 en rojo, también en el arco de los potes. Bajo cada control, solo las escenas
+  con un valor distinto, con × para volver a BASE.
+- **Cambio de escena casi instantáneo:** el editor prepara la escena y la pedalera solo confirma.
+- **Sin microcortes por USB:** ya no lee el preset entero dos veces por segundo; solo un estado corto, y el preset cuando cambia.
+- **Conexión estable a la vista:** las lecturas de fondo ya no ponen la cabecera en «Actividad MIDI» ni bloquean «Reconectar».
+- **Cadena libre:** arrastra DST y EQ a cualquier posición (firmware v17 o posterior).
+- **Diseños y vistas previas** de los 7 diseños; elegir un diseño no admitido ya no desconecta.
+
 ## 0.9.8 · editor 0.9.8 + app Android 0.9.8
 
 El firmware no cambia: sigue siendo la v14.
